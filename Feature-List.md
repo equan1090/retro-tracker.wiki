@@ -11,16 +11,16 @@
 ## 3. Collection
 * Logged in users can create/modify/delete collection
 * Logged in users can add/remove games from collection
-*All users can view collection
+* All users can view collection
 
 
 ## 4. Games
-*All users can view games
+* All users can view games
 
 
 ## 5. Review
-*Logged in users can rate/review video games
-*Logged in users can edit/remove their own review
+* Logged in users can rate/review video games
+* Logged in users can edit/remove their own review
 
 ## BONUS (if we have time)
 * Add tags to video games
