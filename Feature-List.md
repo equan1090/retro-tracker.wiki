@@ -12,12 +12,11 @@
 * Logged in users can create/modify/delete collection
 * Logged in users can add/remove games from collection
 *All users can view collection
-***BONUS: ****Users can add/edit/delete comment on collections
+
 
 ## 4. Games
 *All users can view games
-***BONUS: **Create admin/mod role
-***BONUS: **Users can suggest games to be added to game table
+
 
 ## 5. Review
 *Logged in users can rate/review video games
@@ -25,5 +24,6 @@
 
 ## BONUS (if we have time)
 * Add tags to video games
-
-
+* Users can add/edit/delete comment on collections
+* Create admin/mod role
+* Users can suggest games to be added to game table
