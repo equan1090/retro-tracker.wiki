@@ -1,38 +1,41 @@
 # Users
-## Sign Up 
+## Sign Up
 * As an unauthorized and/or unregistered user, I want to be able to register for an account via a form, so that I can use the features of the website.
-* I want to have three predefined, empty collections (playing, played, favorites) upon entering my home page upon account creation.
-## Log In 
-* As a registered user, I want to be able to log in and access my information and use the website. 
+* I want to have three predefined, empty collections (playing, played, wishlist) upon entering my home page upon account creation.
+## Log In
+* As a registered user, I want to be able to log in and access my information and use the website.
 ## Log Out
-* As a registered user and currently logged in user, I want to be able to log out so other people can not access my account. 
+* As a registered user and currently logged in user, I want to be able to log out so other people can not access my account.
 * As a logged out user, I expect to see random recommendations on games. (?)
 ## Demo Users
 * As an unregistered and unauthorized user, I want to be able to demo the website's features without having to create an account (I can access the demo account).
 
 # Collection
 ## Create Collection
-* As an authorized user, I want to be able to create a collection that belongs to me that can be viewed by others. 
+* As an authorized user, I want to be able to create a collection that belongs to me that can be viewed by others.
 ## Update Collection
 * As an authorized user, I want to be able to edit my collection:
-
-    * Rename the collection name
-    * Add a game to the collection  
-    * Remove a game from the collection 
+  * Rename the collection name
 
 ## Delete Collection
 * As an authorized user, I want to be able to delete my collections with the exception of the three predefined collections.
 ## View Collection
-* Anyone should be able to view collections created by myself or others. 
+* Anyone should be able to view collections created by myself or others.
 * Anyone should be able to view anyone's collections.
 
 # Games
-## Search Games
-## Add Games to Collection 
-## Remove Games from Collection 
+## Add Games to Collection
+* As an authorized user, when im on a game page, I want to be able to select a collection to add that game to.
+  * when the game isn't already part of a specific collection, just add it to the collection
+  * when the game is already part of a specific collection, switch
+  * we expect a title to go into only one of the three default collections at a time
+
+## Remove Games from Collection
+* As an authorized user, when im on a collection page, I want to be able to select a game to remove from the collection.
+  * we expect a title to go into only one of the three default collections at a time
 ## See details of selected game(s)
 ## Display games based on search
-## Filter search 
+## Filter search
 
 # Review
 ## Leave only 1 comment/review on each game
@@ -42,7 +45,8 @@
 ## Delete own review
 
 # Bonus
-## Add Games as Admin 
+## Add Games as Admin
 ## Remove Games as Admin
-## Cookie expiration 
+## Cookie expiration
 ## Reviews on collections
+## Search Games
