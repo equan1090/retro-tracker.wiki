@@ -8,11 +8,11 @@ This page displays the home page. A logged in user should expect to see an overv
 
 ## ```/register```
 This page displays a registration form.
-* GET users/register
-* POST users/register
+* ```GET users/register```
+* ```POST users/register```
 
 ## ```/login```
 This page displays a login form.
-* GET users/login
-* POST users/login
+* ```GET users/login```
+* ```POST users/login```
 
