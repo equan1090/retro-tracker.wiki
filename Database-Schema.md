@@ -1,7 +1,8 @@
 # Users
 
-| Column Header | Data type     |    Details   |
+| **Column Header** | **Data type**     |    **Details**       |
 | ------------- | ------------- | -------------
-| id  | Content Cell  | Content Cell |
-| Content Cell  | Content Cell  | Content Cell |
-| ------------- | ------------- | -------------
+| id            | integer       | not null, PK     |
+| username      | string(25)    | not null, unique |
+| | | |
+
