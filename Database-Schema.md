@@ -1,5 +1,7 @@
+# Users
+
 | Column Header | Data type     |    Details   |
 | ------------- | ------------- | -------------
-| Content Cell  | Content Cell  | Content Cell |
+| id  | Content Cell  | Content Cell |
 | Content Cell  | Content Cell  | Content Cell |
 | ------------- | ------------- | -------------
