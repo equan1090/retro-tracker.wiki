@@ -1,7 +1,7 @@
 # Users
 
 | **Column Header** | **Data type**     |    **Details**       |
-| ------------- | ------------- | -------------
+| -------------     | -------------     | -------------        |
 | id            | integer       | not null, PK     |
 | username      | string(25)    | not null, unique |
 | | | |
