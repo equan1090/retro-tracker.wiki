@@ -29,25 +29,22 @@
   * when the game isn't already part of a specific collection, just add it to the collection
   * when the game is already part of a specific collection, switch
   * we expect a title to go into only one of the three default collections at a time
-
 ## Remove Games from Collection
 * As an authorized user, when Im on a collection page, I want to be able to select a game to remove from the collection.
   * we expect a title to go into only one of the three default collections at a time
 ## See details of selected game(s)
 * As a user or guest, when I click on a specific game, I should be able to see the details of that game
-## Display games based on search
-* As a use or guest, When I enter a phrase into the search bar, I should be able to see a list of games whose title match my phrase
-
 
 # Review
 ## Leave only 1 comment/review on each game
 * As an authorized user, If I click on specific game, I should be able to write a personal review for it.
+* As an unauthorized user, if I want to write a review for a specific game, I will be prompted to either log in or sign up first.
 ## Give a rating/score to games
 * As an authorized user, If I click on a specific game, I should be able to give it my personal rating
 ## Update own rating/review
 * As an authorized user, If click on a specific game, I should be able to edit only my own rating and review
 ## View average score and other reviews left by other users
-* As an authorized user or guest, If I click on a specific game, I should be able to read a collection of reviews the game has
+* As an authorized user or guest, If I click on a specific game, I should be able to read a collection of reviews the game has along with the average score
 ## Delete own review
 * As an authorized user, If I click on a specific game I reviewed, I should be able to delete my own review
 
@@ -56,5 +53,6 @@
 ## Remove Games as Admin
 ## Cookie expiration
 ## Reviews on collections
-## Search Games
+## Display games based on search
+* As a user or guest, When I enter a phrase into the search bar, I should be able to see a list of games whose title match my phrase
 ## Filter search
