@@ -61,7 +61,7 @@
 
 
 ## Schema Diagram
-![](https://github.com/......png)
+![](https://github.com/equan1090/retro-tracker/blob/main/data-schema.png)
 
  
 
