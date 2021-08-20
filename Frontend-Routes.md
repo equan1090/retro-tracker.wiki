@@ -18,6 +18,11 @@ This page displays a login form.
 * ```GET /users/login```
 * ```POST /users/login```
 
+## ```/logout```
+This displays a logout page
+* ```GET /logout```
+* ```POST /logout```
+
 
 ## ```/users/:id```
 This will display the user's profile/home page
@@ -50,7 +55,43 @@ This will delete the collection itself
 This will display all of the games in a collection
 * ```POST /collections/:id/games```
 This will add a game to a collection
-* ```DELETE /collections/:id/games
+* ```DELETE /collections/:id/games```
 This will delete a game from a collections
 
+
+## ```/games```
+This will get all of the available games
+* ```GET /games```
+
+## ```/games/:id```
+This will get all of the information about a game
+* ```GET /games/:id```
+
+## ```/games/:id/reviews```
+This will show all reviews for a given game
+* ```GET /games/:id/reviews```
+This will create a review for a specific game
+* ```POST /games/:id/reviews```
+
+
+## ```/games/:id/reviews/new```
+* ```GET /games/:id/reviews/new```
+This will present a form to create a review
+
+## ```/reviews/:id```
+* ```GET /reviews/:id```
+This will get a review with a given ID
+* ```PATCH /reviews/:id```
+This will edit a review with the given ID
+* ```DELETE /reviews/:id```
+This will delete a review with the given ID
+
+
+## ```/reviews/:id/edit```
+* ```GET /reviews/:id/edit```
+This will present a form that will edit a review
+
+
+
+TODO: Need to do all review pages
 
