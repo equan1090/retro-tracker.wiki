@@ -68,11 +68,10 @@ This will get all of the information about a game
 * ```GET /games/:id```
 
 ## ```/games/:id/reviews```
-This will show all reviews for a given game
 * ```GET /games/:id/reviews```
-This will create a review for a specific game
+This will show all reviews for a given game
 * ```POST /games/:id/reviews```
-
+This will create a review for a specific game
 
 ## ```/games/:id/reviews/new```
 * ```GET /games/:id/reviews/new```
@@ -90,8 +89,3 @@ This will delete a review with the given ID
 ## ```/reviews/:id/edit```
 * ```GET /reviews/:id/edit```
 This will present a form that will edit a review
-
-
-
-TODO: Need to do all review pages
-
