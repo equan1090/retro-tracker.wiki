@@ -14,8 +14,7 @@
 ## Create Collection
 * As an authorized user, I want to be able to create a collection that belongs to me that can be viewed by others.
 ## Update Collection
-* As an authorized user, I want to be able to edit my collection:
-  * Rename the collection name
+* As an authorized user, I want to be able to rename my collection
 
 ## Delete Collection
 * As an authorized user, I want to be able to delete my collections with the exception of the three predefined collections.
