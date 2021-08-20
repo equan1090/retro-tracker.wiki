@@ -44,9 +44,9 @@ This will display a form that the user can fill out to create a new collection
 ## ```/collections/:id```
 * ```GET /collections/:id```
 This will display the information on this collection
-* ```PATCH /collections/:id```
+* ```POST /collections/:id```
 This will update the name of the collection
-* ```DELETE /collection/:id```
+* ```DELETE /api/collections/:id```
 This will delete the collection itself
 
 
@@ -55,7 +55,7 @@ This will delete the collection itself
 This will display all of the games in a collection
 * ```POST /collections/:id/games```
 This will add a game to a collection
-* ```DELETE /collections/:id/games```
+* ```DELETE /api/collections/:id/games```
 This will delete a game from a collections
 
 
@@ -80,9 +80,9 @@ This will present a form to create a review
 ## ```/reviews/:id```
 * ```GET /reviews/:id```
 This will get a review with a given ID
-* ```PATCH /reviews/:id```
+* ```POST /reviews/:id```
 This will edit a review with the given ID
-* ```DELETE /reviews/:id```
+* ```DELETE /api/reviews/:id```
 This will delete a review with the given ID
 
 
