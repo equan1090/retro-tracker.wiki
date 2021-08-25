@@ -32,13 +32,15 @@ This will display the user's profile/home page
 ## ```/collections```
 * ```GET /collections```
 This will display all of the collections in the collections database table
-* ```POST /collections```
-This will create a new collection
+
 
 
 ## ```/collections/new```
 This will display a form that the user can fill out to create a new collection
 * ```GET /collections/new```
+This will create a new collection
+* ```POST /collections```
+
 
 
 ## ```/collections/:id```
