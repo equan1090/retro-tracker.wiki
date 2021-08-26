@@ -69,6 +69,8 @@ This will get all of the available games
 ## ```/games/:id```
 This will get all of the information about a game
 * ```GET /games/:id```
+* ```GET /api/games/:id```
+Get all the information about a specific game
 
 ## ```/games/:id/reviews```
 * ```GET /games/:id/reviews```
