@@ -50,7 +50,8 @@ This will display the information on this collection
 This will update the name of the collection
 * ```DELETE /api/collections/:id```
 This will delete the collection itself
-
+* ```POST /api/collections/:id```
+This will add a game to the collection
 
 ## ```/collections/:id/games```
 * ```GET /collections/:id/games```
