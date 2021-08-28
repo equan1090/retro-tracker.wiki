@@ -19,7 +19,7 @@
 |  description | text  | not null |
 |  platform | varchar(25)  | not null |
 |  publisher | varchar(50)  | not null |
-
+|  image     | varchar      | not null |
 
 
 ### Collections
